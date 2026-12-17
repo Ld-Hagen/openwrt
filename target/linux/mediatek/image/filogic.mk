@@ -890,6 +890,17 @@ define Device/bananapi_bpi-r4-pro-4e
 endef
 TARGET_DEVICES += bananapi_bpi-r4-pro-4e
 
+define Device/bananapi_bpi-r4-pro-8e
+  DEVICE_MODEL := BPi-R4 Pro 8E
+  DEVICE_DTS := mt7988a-bananapi-bpi-r4-pro-8e
+  DEVICE_DTS_CONFIG := config-mt7988a-bananapi-bpi-r4-pro-8e
+  DEVICE_BL2 := comb-4bg
+  $(call Device/bananapi_bpi-r4-pro-common)
+  DEVICE_PACKAGES += mt7988-2p5g-phy-firmware
+  DEVICE_DTS_OVERLAY += mt7988a-bananapi-bpi-r4-pro-8e-wan-phy mt7988a-bananapi-bpi-r4-pro-8e-wan-sfp
+endef
+TARGET_DEVICES += bananapi_bpi-r4-pro-8e
+
 define Device/bananapi_bpi-r4-pro-8x
   DEVICE_MODEL := BPi-R4 Pro 8X
   DEVICE_DTS := mt7988a-bananapi-bpi-r4-pro-8x
