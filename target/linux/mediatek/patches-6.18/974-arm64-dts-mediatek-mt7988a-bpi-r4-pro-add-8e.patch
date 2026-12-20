@@ -5,10 +5,10 @@ Add a distinct device tree and WAN overlays for the 8E variant.
 
 ---
  arch/arm64/boot/dts/mediatek/Makefile              |  4 +++
- .../mediatek/mt7988a-bananapi-bpi-r4-pro-8e.dts    | 57 ++++++++++++++++++++++
+ .../mediatek/mt7988a-bananapi-bpi-r4-pro-8e.dts    | 59 ++++++++++++++++++++++
  .../mt7988a-bananapi-bpi-r4-pro-8e-wan-phy.dtso   | 34 +++++++++++++
  .../mt7988a-bananapi-bpi-r4-pro-8e-wan-sfp.dtso   | 20 ++++++++
- 4 files changed, 115 insertions(+)
+ 4 files changed, 117 insertions(+)
 
 --- a/arch/arm64/boot/dts/mediatek/Makefile
 +++ b/arch/arm64/boot/dts/mediatek/Makefile
@@ -31,7 +31,7 @@ Add a distinct device tree and WAN overlays for the 8E variant.
  DTC_FLAGS_mt8395-radxa-nio-12l := -@
 --- /dev/null
 +++ b/arch/arm64/boot/dts/mediatek/mt7988a-bananapi-bpi-r4-pro-8e.dts
-@@ -0,0 +1,57 @@
+@@ -0,0 +1,59 @@
 +// SPDX-License-Identifier: (GPL-2.0 OR MIT)
 +/*
 + * Copyright (C) 2025 MediaTek Inc.
